@@ -2,8 +2,6 @@
 
 SpacePixels is a fun, yet highly capable Java-based astrophotography and transient detection suite built for amateur astronomers. It provides a way to explore the dynamic data that is normally lost during the traditional image stacking process. Under the hood lies a very powerful detection engine designed to process FITS image sequences, plate-solve starry fields, and automatically detect moving targets like asteroids, comets, and other slow-moving objects.
 
-Powered by the highly tuned **JTransientEngine**, SpacePixels utilizes temporal baseline stretching and mathematical Auto-Tuning to find faint targets that standard detection pipelines miss.
-
 ---
 
 ## 📑 Table of Contents
