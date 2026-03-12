@@ -1,8 +1,8 @@
 # 🌌 SpacePixels
 
-SpacePixels is a powerful, Java-based astrophotography and transient detection suite. It is designed to help amateur and professional astronomers process FITS image sequences, plate-solve starry fields, and automatically detect moving targets like asteroids, comets, and Kuiper Belt Objects (KBOs).
+SpacePixels is a fun, yet highly capable Java-based astrophotography and transient detection suite built for amateur astronomers. It provides a way to explore the dynamic data that is normally lost during the traditional image stacking process. Under the hood lies a very powerful detection engine designed to process FITS image sequences, plate-solve starry fields, and automatically detect moving targets like asteroids, comets, and other slow-moving objects.
 
-Powered by the highly tuned **JTransientEngine**, SpacePixels utilizes temporal baseline stretching and mathematical Auto-Tuning to find faint, slow-moving objects that standard detection pipelines miss.
+Powered by the highly tuned **JTransientEngine**, SpacePixels utilizes temporal baseline stretching and mathematical Auto-Tuning to find faint targets that standard detection pipelines miss.
 
 ---
 
@@ -58,7 +58,7 @@ The core of SpacePixels is the **JTransientEngine**, an advanced tracking and li
 * **Detect Objects (Entire Set):** Runs the full multi-frame Track Linker pipeline across all imported monochrome images. It links moving objects frame-by-frame, filtering out stationary stars and hot pixels to find real asteroids.
 
 ### 🐢 Detect Slow Movers (Iterative Pipeline)
-This is SpacePixels' most advanced scientific feature. Extremely slow-moving objects (like Kuiper Belt Objects) often move less than a single pixel between consecutive frames, causing standard engines to mistakenly filter them out as "stationary stars."
+This is SpacePixels' most advanced detection feature. Extremely slow-moving objects often move less than a single pixel between consecutive frames, causing standard engines to mistakenly filter them out as "stationary stars."
 
 When you click **Detect Slow Movers (Iterative)**, SpacePixels applies **Temporal Baseline Stretching**:
 1. It runs multiple detection passes over your data using sub-samples of maximally spaced frames (e.g., 5 frames, then 10 frames, then 15 frames).
