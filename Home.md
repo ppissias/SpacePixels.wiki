@@ -75,12 +75,6 @@ Because atmospheric seeing, moonlight, and mount tracking error change every sin
 3. The engine performs a parameter sweep (the "Elbow Method"), testing dozens of combinations to find the exact threshold where background noise drops off and true stable stars remain.
 4. It then physically measures the atmospheric star wobble and optical elongation of your specific frames to set the Kinematic tracking filters.
 
-### Configurable Constraints
-Power users can adjust the strictness of the Auto-Tuner in the Configuration Panel:
-* **Search Radius:** How far (in pixels) the tuner looks to link stars. Lower this (e.g., `4.0`) for perfectly registered/aligned images.
-* **Max Transient Ratio:** The maximum allowable noise. Set to `0.05` to ensure the tuner only selects settings that yield 95% pure stars.
-* **Min Jitter Floor & Safety Multipliers:** Prevents the engine from suffocating faint stars on nights with exceptionally good seeing.
-
 ### Manual Configuration
 If you prefer total control, the Configuration Panel allows you to manually tweak:
 * **Source Extraction:** Detection sigmas, min pixels, and edge margins.
